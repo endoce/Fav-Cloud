@@ -4,11 +4,11 @@ This file is the concise cross-device handoff record for humans and AI agents. R
 
 ## Current state
 
-- Last synchronized: 2026-11-18 (Asia/Shanghai)
+- Last synchronized: 2026-12-17 (Asia/Shanghai)
 - Repository: `endoce/Fav-Cloud`
 - Branch: `master`
 - Published sites: https://endoce.github.io/Fav-Cloud/, https://fav-cloud.pages.dev/, and https://fav.ydht.net/
-- Last functional baseline commit: `39fe2d9c35ea839699bab2a9340ff3c5d08c5bb1`
+- Last functional baseline commit: `99766a0955c03b3de7daab1035e343b8a8188b90`
 - Status: `master` is the deployment source for GitHub Pages and Cloudflare Pages
 - Handoff authority: `endoce/Fav-Cloud` is independent from `personal-infra-ops`; use this repository's `AGENTS.md`, `AI_README.md`, and `WORKLOG.md` for Fav Cloud work.
 - Active work: none
@@ -83,6 +83,10 @@ At the end of a material task:
 4. Keep entries factual and omit private chain-of-thought or credentials.
 
 ## Recent changes
+
+### 2026-12-17
+
+- Updated the X (Twitter) bookmark to `https://x.com/` and verified the committed HTML. Page commit: `99766a0955c03b3de7daab1035e343b8a8188b90`.
 
 ### 2026-11-18 — Remove Linkding bookmark
 
